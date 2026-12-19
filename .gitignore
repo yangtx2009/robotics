@@ -1,3 +1,5 @@
 isaacsim/*
 openpi/*
 *.usd
+.venv
+.venv-openpi
